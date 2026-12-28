@@ -49,6 +49,7 @@ Open and run:
 
 - `0_basic_api_request/api_request.ipynb` - sends one question to Bedrock
 - `1_multi_turn_conversation/conversation.ipynb` - sends a short conversation
+- `3_converse_stream_events/converse_stream_events.ipynb` - streams a multi-turn conversation and handles response events
 
 Choose the `boto-playground` Python kernel if Jupyter asks.
 
@@ -56,5 +57,6 @@ Choose the `boto-playground` Python kernel if Jupyter asks.
 
 - `0_basic_api_request/api_request.ipynb` - basic Bedrock API example
 - `1_multi_turn_conversation/conversation.ipynb` - multi-turn chat example
+- `3_converse_stream_events/converse_stream_events.ipynb` - multi-turn chat using ConverseStream
 - `bedrock_config.py` - shared Bedrock client and model configuration
 - `util.py` - simple message and chat helper functions
