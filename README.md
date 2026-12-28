@@ -50,6 +50,8 @@ Open and run:
 - `0_basic_api_request/api_request.ipynb` - sends one question to Bedrock
 - `1_multi_turn_conversation/conversation.ipynb` - sends a short conversation
 - `3_converse_stream_events/converse_stream_events.ipynb` - streams a multi-turn conversation and handles response events
+- `4_message_prefill_stop_sequence/message_prefill_stop_sequence.ipynb` - continues an assistant prefill and stops at a configured sequence
+- `4_message_prefill_stop_sequence/character_limit.ipynb` - truncates a prefilled Converse response to at most N characters
 
 Choose the `boto-playground` Python kernel if Jupyter asks.
 
@@ -58,5 +60,7 @@ Choose the `boto-playground` Python kernel if Jupyter asks.
 - `0_basic_api_request/api_request.ipynb` - basic Bedrock API example
 - `1_multi_turn_conversation/conversation.ipynb` - multi-turn chat example
 - `3_converse_stream_events/converse_stream_events.ipynb` - multi-turn chat using ConverseStream
+- `4_message_prefill_stop_sequence/message_prefill_stop_sequence.ipynb` - message prefill and stop sequence using Converse
+- `4_message_prefill_stop_sequence/character_limit.ipynb` - response character limit using Converse
 - `bedrock_config.py` - shared Bedrock client and model configuration
 - `util.py` - simple message and chat helper functions
